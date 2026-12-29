@@ -1,0 +1,31 @@
+{
+  "units": "d = hbar = 2m = 1, ER = pi^2",
+  "V": 8,
+  "omega": 1.0,
+  "n_bottom": -16,
+  "n_top": 32,
+  "chunk_points": 20000,
+  "seed": 137,
+  "tol": 1e-08,
+  "batches": 10,
+  "panels": [
+    {
+      "V0": -1,
+      "epsilon_mesh": 16,
+      "paper_batches": 2141,
+      "csv": "V0_minus1.csv"
+    },
+    {
+      "V0": -2,
+      "epsilon_mesh": 16,
+      "paper_batches": 2000,
+      "csv": "V0_minus2.csv"
+    },
+    {
+      "V0": -3,
+      "epsilon_mesh": 8,
+      "paper_batches": 5051,
+      "csv": "V0_minus3.csv"
+    }
+  ]
+}

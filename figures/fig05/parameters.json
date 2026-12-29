@@ -1,0 +1,28 @@
+{
+  "E_max_over_ER": 2.0,
+  "E_min_over_ER": 0.0,
+  "V0_over_ER": 0.25,
+  "V_over_ER": 1.0,
+  "eps_mesh": 32,
+  "movedirect": "right",
+  "n_bottom": -16,
+  "n_top": 32,
+  "omega_over_ER": 0.2,
+  "panels": [
+    {
+      "kind": "hard",
+      "seed_index": 0
+    },
+    {
+      "kind": "ramp",
+      "ramp_length": 4.0,
+      "seed_index": 1
+    }
+  ],
+  "ramp_x_mesh": 32,
+  "seed": 137,
+  "samples": 100000,
+  "chunk_size": 50000,
+  "paper_samples": 10000000,
+  "check_E0": 1.2
+}

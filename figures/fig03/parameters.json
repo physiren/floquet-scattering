@@ -1,0 +1,67 @@
+{
+  "E_max_over_ER": 5.0,
+  "E_min_over_ER": -0.4,
+  "V_over_ER": 1.0,
+  "cell_x_steps": 32,
+  "closed": {
+    "freq_bottom": -30,
+    "freq_top": 30,
+    "g_bottom": -5,
+    "g_top": 5,
+    "k_mesh": 301,
+    "min_weight": 0.001,
+    "time_steps": 1024
+  },
+  "eps_mesh": 64,
+  "n_bottom": -8,
+  "n_top": 18,
+  "omega_over_ER": 0.5,
+  "panels": [
+    {
+      "boundary": "hard",
+      "V0_over_ER": 0.5,
+      "seed_index": 1,
+      "ramp_length": 0
+    },
+    {
+      "boundary": "ramp",
+      "V0_over_ER": 0.5,
+      "seed_index": 2,
+      "ramp_length": 2
+    },
+    {
+      "boundary": "ramp",
+      "V0_over_ER": 0.5,
+      "seed_index": 3,
+      "ramp_length": 4
+    }
+  ],
+  "ramp_x_mesh": 32.0,
+  "seed": 137,
+  "samples": 100000,
+  "paper_samples": 10000000,
+  "paper_extensions": {
+    "2": {"16": 8000000, "26": 8000000},
+    "4": {"16": 160000000, "19": 20000000, "26": 20000000}
+  },
+  "chunk_size": 50000,
+  "pilot_indices": [
+    16,
+    18,
+    22
+  ],
+  "guide_index": 44,
+  "semi_mesh": 240,
+  "semi_cutoff": 40,
+  "k_mesh_a": 1201,
+  "windows": [
+    [
+      -0.25,
+      0.25
+    ],
+    [
+      0.75,
+      1.25
+    ]
+  ]
+}

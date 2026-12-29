@@ -1,0 +1,152 @@
+[
+  {
+    "file": "fig3_convergence/data/lb2_16.npz",
+    "bytes": 29460,
+    "sha256": "fd9a142fa5e2ecfdc51366bc5b2bf4a8ec4a569175ec1350e36fd29d762c74c1"
+  },
+  {
+    "file": "fig3_convergence/data/lb2_26.npz",
+    "bytes": 29555,
+    "sha256": "e83417c785b8cab59cbdbdb21e49c861c8ffb4aac4f1aa34cef01d9a5838decb"
+  },
+  {
+    "file": "fig3_convergence/data/lb4_16.npz",
+    "bytes": 29430,
+    "sha256": "d87684812940e7700f371bc1dec074daca771db02224eb8baa0596bd3d446356"
+  },
+  {
+    "file": "fig3_convergence/data/lb4_19.npz",
+    "bytes": 28066,
+    "sha256": "bb05d2e335d6177f9f27266f19e147a96cf038e379eef1971280aa97da799632"
+  },
+  {
+    "file": "fig3_convergence/data/lb4_26.npz",
+    "bytes": 29614,
+    "sha256": "816671f10c86adb92d63c9a0c7a13c195e094e705791bd6f38b969e2b5040681"
+  },
+  {
+    "file": "figures/fig01/assets/Figure1.pdf",
+    "bytes": 355177,
+    "sha256": "b00ef25439784b091de02bb0ea960a907b6e7050d8a596b1ad368ab902b17417"
+  },
+  {
+    "file": "figures/fig02/reference/branches.npz",
+    "bytes": 93153,
+    "sha256": "c017d84cd91ac23bfa0f9ef666ddc1b0423a3b3b61fe86d0ee052344c4ef53c7"
+  },
+  {
+    "file": "figures/fig02/reference/hard.npz",
+    "bytes": 147493,
+    "sha256": "10db65a749681cb5c5a9f17113a4f814dd8d7f6b22bd9c4cac0da0ea45dc5e51"
+  },
+  {
+    "file": "figures/fig02/reference/ramp.npz",
+    "bytes": 51482,
+    "sha256": "a53ed04a6fbf44f5e22344c349ab8bef6da5c0073b95a5007ab04075588c4b62"
+  },
+  {
+    "file": "figures/fig02/reference/reflection_data.npz",
+    "bytes": 49541,
+    "sha256": "60d652a852f72f033740f038b436a7dc5a1c1dad14166b40d767f75ff4277c9f"
+  },
+  {
+    "file": "figures/fig03/parameters.json",
+    "bytes": 1146,
+    "sha256": "1b09cf4e8bcbf0ad63475a89e461b5b7a58938640836dfcafb2e1c24bd9401d8"
+  },
+  {
+    "file": "figures/fig03/reference/figure3_plot_data.npz",
+    "bytes": 512619,
+    "sha256": "229ed395fc3cd29c62a0002c9a9a8bd7896f062f09b4bddded86facd3894e9e0"
+  },
+  {
+    "file": "figures/fig03/reference/intersections.json",
+    "bytes": 3557,
+    "sha256": "2640426ac3092f587b7fcad04099a621792fb42c1f5177a04683f3f5e8b8de24"
+  },
+  {
+    "file": "figures/fig03/validation/before_extensions.npz",
+    "bytes": 512401,
+    "sha256": "5673b864cca3c4a1f4812576ac0a213f457b6700075cf2663d8a1dc16cdfeafd"
+  },
+  {
+    "file": "figures/fig03/validation/legacy_100k.npz",
+    "bytes": 4263097,
+    "sha256": "b7869cc2cb4260e7317f4afdef0f3fc8194216f2254d14e47733ce27bbfe68e7"
+  },
+  {
+    "file": "figures/fig04/reference/complete_spectrum.npz",
+    "bytes": 2899081,
+    "sha256": "7560fe6cec9f12c93fc931044af4be386010aceb7c18b9447446ece53286b2ed"
+  },
+  {
+    "file": "figures/fig04/reference/three_seg_data.npz",
+    "bytes": 17056,
+    "sha256": "6446df9fb1c65ae782f27176c842d8aa4415312f57ce95d1ccf0d6f40f43c9e1"
+  },
+  {
+    "file": "figures/fig05/reference/responses.npz",
+    "bytes": 200872,
+    "sha256": "4517533bc1fa21aa1ff79c07f82a66865d69e41c3edfb98f318c260cebb160df"
+  },
+  {
+    "file": "figures/fig05/validation/legacy_100k.npz",
+    "bytes": 245117,
+    "sha256": "2d69ff75a1c088d056b7384f95dd9d9e7238a12a712b97774aeb469317124e6c"
+  },
+  {
+    "file": "figures/fig05/validation/reflection.npz",
+    "bytes": 1127648,
+    "sha256": "889e043d6daf2eb29edf98cf4206704912ae8fd730abae05df821a2fc66aa99b"
+  },
+  {
+    "file": "figures/fig06/assets/device.pdf",
+    "bytes": 155108,
+    "sha256": "7c10e414463275779d250d5f7fd3aec51c6a515b1ac070aba3123200301227f2"
+  },
+  {
+    "file": "figures/fig06/reference/gaussian.npz",
+    "bytes": 62200,
+    "sha256": "7e5c240fa4781b1333614780e581a4a4dbb93c37b34264fac2f08e9e858489b3"
+  },
+  {
+    "file": "figures/fig06/reference/saw.npz",
+    "bytes": 197302,
+    "sha256": "cde25e7465850ba39cc38ea5b1c9cde88916c7b1501f4042b6b860039d2b0065"
+  },
+  {
+    "file": "figures/fig07/assets/app_smerge.pdf",
+    "bytes": 100722,
+    "sha256": "94c8e720144350692cf30abe3b94464ab827d304a40adbe03d897a36517dab44"
+  },
+  {
+    "file": "figures/fig08/reference/V0_minus1.csv",
+    "bytes": 92340,
+    "sha256": "0dd7d2803950fa68005bfe22294d3917bff4a65a03a234d573f46e69fd2156d3"
+  },
+  {
+    "file": "figures/fig08/reference/V0_minus2.csv",
+    "bytes": 86232,
+    "sha256": "86889e43434280c9493261f72ca03a8203ec2c62d26099033bfc53e419061b3a"
+  },
+  {
+    "file": "figures/fig08/reference/V0_minus3.csv",
+    "bytes": 219250,
+    "sha256": "5543b7cc39af530475ad70ae6a099e69736fe0317ba2027b29ac5bf098585d07"
+  },
+  {
+    "file": "figures/fig09/reference/fig9c.csv",
+    "bytes": 28158,
+    "sha256": "d14b6530443c1b72c10d6881ad82a39f0512ec50df86345c385f9b2441b8fc13"
+  },
+  {
+    "file": "figures/fig09/reference/midpoint_edges.csv",
+    "bytes": 640,
+    "sha256": "d567c54c08f686497415921be2fcef72235d670b43173da0e55f209913bac5aa"
+  },
+  {
+    "file": "figures/fig09/reference/spectral_edges.csv",
+    "bytes": 726,
+    "sha256": "b32de30feaae1865d13fcf96d387b509aa359a385c828825818d9dce5cd4b174"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "omega_over_ER": 1.2,
+  "epsilon_over_ER": -0.4,
+  "incident_energy": 2.0,
+  "sidebands": [
+    8,
+    10,
+    12
+  ],
+  "harmonics": [
+    4,
+    5,
+    6,
+    8,
+    10,
+    12
+  ],
+  "midpoint_steps": [
+    24,
+    48,
+    96,
+    192,
+    384,
+    768,
+    1536,
+    3072,
+    6144
+  ]
+}

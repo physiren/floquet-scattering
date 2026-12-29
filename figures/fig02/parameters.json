@@ -1,0 +1,36 @@
+{
+  "V_over_ER": 1.0,
+  "omega_over_ER": 0.5,
+  "n_bottom": -8,
+  "n_top": 18,
+  "cell_x_steps": 32,
+  "hard": {
+    "modulation_over_ER": [
+      0.0,
+      0.2,
+      0.5,
+      1.0
+    ],
+    "eps_mesh": 32,
+    "N_MC": 100000,
+    "seed": 13579
+  },
+  "ramp": {
+    "modulation_over_ER": 0.5,
+    "ramp_lengths": [
+      0.0,
+      4.0,
+      8.0,
+      16.0
+    ],
+    "ramp_x_mesh": 32.0,
+    "eps_mesh": 8,
+    "N_MC": 5000,
+    "seed": 97531
+  },
+  "energy_over_ER": [
+    0.0,
+    5.0
+  ],
+  "transmitted_energy": 0.3
+}

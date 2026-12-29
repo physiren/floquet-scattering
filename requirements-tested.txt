@@ -1,0 +1,7 @@
+# Numeric and rendering stack used for validation with CPython 3.11.5 on macOS arm64.
+numpy==1.24.3
+scipy==1.11.1
+numba==0.57.1
+llvmlite==0.40.0
+matplotlib==3.7.2
+pypdf==6.21.4
